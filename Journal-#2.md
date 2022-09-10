@@ -1,0 +1,1 @@
+[Journal #2, Motherboards and the Hardware which populates them](https://docs.google.com/document/d/15fDAckrvJq02LbtQeJK6ynV1ahL-KJ03Xm_jeUaM240/edit?usp=sharing)
