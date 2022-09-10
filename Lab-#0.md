@@ -1,0 +1,1 @@
+[Lab #0, finding our IP and Pinging ](https://docs.google.com/document/d/1_F-JJb3ccaUkn9cs8RLW4keaepxMIEPislUaYrUG0Fg/edit?usp=sharing)
