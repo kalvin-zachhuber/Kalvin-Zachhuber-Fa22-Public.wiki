@@ -1,0 +1,1 @@
+[Lab #1, Data Types](https://docs.google.com/document/d/1JcNLdExGVKLGttovWCebjpui_3b6kmvvXFaxWTCBzWQ/edit?usp=sharing)
