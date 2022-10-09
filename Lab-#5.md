@@ -1,0 +1,1 @@
+[Lab 5, PC Purchase](https://docs.google.com/document/d/1aGXit1QPTANNP-n-SzfEKaZEEHC_6oYP0gvBr7jqKHk/edit?usp=sharing)
