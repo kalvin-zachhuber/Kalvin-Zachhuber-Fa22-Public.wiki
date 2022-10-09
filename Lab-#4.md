@@ -1,0 +1,1 @@
+[Lab #4, Hard drives](https://docs.google.com/document/d/14KZbXtH3KyUxN9JoDPdhmOvaUESqp0LJwTOEtx7DMwg/edit?usp=sharing)
