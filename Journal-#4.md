@@ -1,0 +1,1 @@
+[Journal #4](https://docs.google.com/document/d/1ITw7RLwtm-wCQ27Blw087cWf7jxA-9fBxRpmBXR2meM/edit?usp=sharing)
